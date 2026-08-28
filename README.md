@@ -1,6 +1,3 @@
-
-
-````markdown
 # How Cooked Am I?
 
 > **The uncomfortably honest career check.**
@@ -163,7 +160,7 @@ How-Cooked-Am-I/
 │   └── .env.local
 │
 └── README.md
-````
+```
 
 ---
 
