@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+pydantic
+python-multipart
+
+opencv-python-headless
+faster-whisper
+
+transformers
+torch
+pillow
+
+google-genai
+python-dotenv
